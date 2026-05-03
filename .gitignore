@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Docker
+*.env
+.env
+
+# Airflow logs
+airflow/logs/
+airflow/plugins/
+
+# Large dataset files (>100MB GitHub limit)
+archive/orders.csv
+archive/order_products__prior.csv
+archive/order_products__train.csv
+
+# Generated insights output (keep report, ignore large PNGs if needed)
+# insights_output/*.png
+
+# Database dumps
+*.dump
+*.sql.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

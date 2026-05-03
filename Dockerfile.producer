@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+WORKDIR /usr/src/app
+COPY requirements-producer.txt ./requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+# Scripts and archive are mounted as volumes in docker-compose.yml

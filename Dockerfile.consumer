@@ -1,0 +1,6 @@
+FROM python:3.11-slim
+WORKDIR /usr/src/app
+RUN pip install --no-cache-dir kafka-python psycopg2-binary
+COPY scripts/ ./scripts/
+RUN chmod +x scripts/kafka_consumer.py
+CMD ["python", "scripts/kafka_consumer.py", "--topic", "instacart_orders", "--bootstrap-server", "kafka:9092"]
